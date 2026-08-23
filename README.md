@@ -1,11 +1,7 @@
 <h1 align="center">Hi 👋, I'm Ashish Upadhyay</h1>
-<h3 align="center">CSE,BPIT(GGSIPU)</h3>
-
-- 🌱 I’m currently learning **Data Structure and Algorithms + Web Development**
+<h3 align="center">CSE,BPIT(GGSIPU), Cognizant Technology Solutions</h3>
 
 - 📫 How to reach me **Ashishupadhyay8742@gmail.com**
-
-- ⚡ Fun fact **I don't think, I am funny :)**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
